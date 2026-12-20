@@ -583,4 +583,4 @@ scripts/check-line-limit.sh
 
 ## License
 
-Apache-2.0 | (c) 2026 [Cocode](https://example.com) | Created by [Babak Bandpey](https://linkedin.com/in/babakbandpey)
+MITNC-1.0 | (c) 2026 [Cocode](https://example.com) | Created by [Babak Bandpey](https://linkedin.com/in/babakbandpey)
