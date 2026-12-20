@@ -25,7 +25,7 @@ claude-email polls an IMAP mailbox for authorized commands, executes them via `c
 
 ## License
 
-Apache-2.0
+MITNC-1.0
 
 ## License
 
